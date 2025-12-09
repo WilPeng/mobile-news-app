@@ -1,0 +1,55 @@
+// 自定义 Element Plus 主题
+@forward 'element-plus/theme-chalk/src/common/var.scss' with ($colors: ('primary': ('base': #409eff,
+    ),
+    'success': ('base': #67c23a,
+    ),
+    'warning': ('base': #e6a23c,
+    ),
+    'danger': ('base': #f56c6c,
+    ),
+    'error': ('base': #f56c6c,
+    ),
+    'info': ('base': #909399,
+    ),
+  ),
+
+  // 移动端适配 - 调整组件大小
+  $button-padding-vertical: ('default': 12px,
+    'small': 8px,
+    'large': 16px),
+
+  $button-padding-horizontal: ('default': 20px,
+    'small': 12px,
+    'large': 24px),
+
+  // 调整字体大小
+  $font-size: ('extra-large': 20px,
+    'large': 18px,
+    'medium': 16px,
+    'base': 14px,
+    'small': 13px,
+    'extra-small': 12px));
+
+// 导入所有 Element Plus 样式
+// @use "element-plus/theme-chalk/src/index.scss" as *;
+
+// 或者按需导入 (推荐)
+@use "element-plus/theme-chalk/src/button.scss";
+@use "element-plus/theme-chalk/src/input.scss";
+@use "element-plus/theme-chalk/src/form.scss";
+@use "element-plus/theme-chalk/src/message.scss";
+@use "element-plus/theme-chalk/src/container.scss";
+@use "element-plus/theme-chalk/src/header.scss";
+@use "element-plus/theme-chalk/src/main.scss";
+@use "element-plus/theme-chalk/src/footer.scss";
+@use "element-plus/theme-chalk/src/card.scss";
+@use "element-plus/theme-chalk/src/avatar.scss";
+@use "element-plus/theme-chalk/src/menu.scss";
+@use "element-plus/theme-chalk/src/dropdown.scss";
+@use "element-plus/theme-chalk/src/dialog.scss";
+@use "element-plus/theme-chalk/src/upload.scss";
+@use "element-plus/theme-chalk/src/image.scss";
+@use "element-plus/theme-chalk/src/tag.scss";
+@use "element-plus/theme-chalk/src/loading.scss";
+@use "element-plus/theme-chalk/src/infinite-scroll.scss";
+@use "element-plus/theme-chalk/src/popover.scss";
